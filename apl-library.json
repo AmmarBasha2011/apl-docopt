@@ -1,0 +1,20 @@
+{
+  "name": "docopt",
+  "package": "docopt",
+  "version": "1.0.0",
+  "title": "مكتبة docopt — واجهات سطر الأوامر للغة APL",
+  "description": "واجهات سطر الأوامر. كلمات عربية للغة APL تلف حزمة docopt.",
+  "entry": "docopt_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "docopt"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "docopt"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-docopt"
+}
